@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Royal Care Center</title>
+    <link rel="icon" type="image/x-icon" href="images/logo-removebg-preview.png">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="contact.css">
+
+<!-- Google Translate -->
+<script type="text/javascript">
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,ar',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">
+            <img src="images/logo-removebg-preview.png" alt="Rehab Smart" class="logo-img">
+            <div class="logo-text">
+                <span class="brand-rehab">Rehab Smart</span>
+            </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="main.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="director.html"><i class="fas fa-user-md"></i>Director</a></li>
+            <li><a href="Insurance.html"><i class="fa-solid fa-shield-halved"></i>Insurance</a></li>
+            <li class="departments-link">
+                <a href="#departments"><i class="fas fa-layer-group"></i> Departments</a>
+                <div class="departments-dropdown">
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-child"></i></div><a href="pediatrics.html">Pediatric Rehabilitation Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-spider"></i></div><a href="Spider.html">Spider machine</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-user-friends"></i></div><a href="Adult.html">Adult Rehabilitation Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-dumbbell"></i></div><a href="Exercise.html">Therapeutic Exercise Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-brain"></i></div><a href="Behavioral.html">Behavioral Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-comment-dots"></i></div><a href="Speech.html">Speech Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-hand-holding-heart"></i></div><a href="Occupational.html">Occupational Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-female"></i></div><a href="Women.html">Women's Section</a></div>
+                </div>
+            </li>
+            <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="booking.html" class="book-btn"><i class="fas fa-calendar-check"></i> Book Appointment</a></li>
+        </ul>
+        <div class="navbar-actions">
+    
+    <div class="lang-switcher">
+        <div class="lang-btn ar active" onclick="setLang('ar')">AR</div>
+        <div class="lang-btn en" onclick="setLang('en')">EN</div>
+    </div>
+
+    <button class="mobile-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+    </button>
+    </div>
+</nav>
+
+<main class="contact-main">
+    <div class="container">
+
+        <div class="contact-header reveal">
+            <span class="small-tag">We Are Here to Help You</span>
+            <h1>We are happy to answer your <span class="text-primary">questions</span></h1>
+            <div class="header-line"></div>
+            <p>Whether you want to book an appointment or have a question about our services, our team is ready to respond immediately.</p>
+            <p>You can contact us via phone, WhatsApp, email, or visit one of our branches.</p>
+            <p>Working hours: Saturday – Thursday, 8:00 AM – 4:00 PM</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info-side reveal-right">
+                <div class="info-card">
+                    <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                    <div class="details">
+                        <h3>Phone Number</h3>
+                        <p>042433287</p>
+                        <a href="tel:042433287">Call Now</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+                    <div class="details">
+                        <h3>WhatsApp Branch 1</h3>
+                        <p>+972 599 230 793</p>
+                        <a href="https://wa.me/972599230793" target="_blank">Start Chat</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+                    <div class="details">
+                        <h3>WhatsApp Branch 2</h3>
+                        <p>+970 594 090 910</p>
+                        <a href="https://wa.me/970594090910" target="_blank">Start Chat</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="icon-box"><i class="fas fa-location-dot"></i></div>
+                    <div class="details">
+                        <h3>Our Location</h3>
+                        <p>Palestine, Jenin, Al-Dakhiliya Roundabout, Al-Adl Building, 2nd Floor</p>
+                        <br>
+                        <p>Palestine, Jenin, University Tower, 2nd Floor, opposite the bus station complex</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card reveal-left">
+                <div class="form-wrapper">
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <div class="input-field">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="userName" placeholder="Enter your full name...">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number</label>
+                        <div class="input-field">
+                            <i class="fas fa-phone"></i>
+                            <input type="tel" id="userPhone" placeholder="05x-xxxxxxx">
+                        </div>
+                    </div>
+
+                    <div class="suggestions-box">
+                        <label><i class="fas fa-lightbulb"></i> Suggested Questions (click to fill):</label>
+                        <div class="tags-container">
+                            <span class="suggestion-tag" onclick="fillMessage('I would like to book a child evaluation appointment.')">Child Evaluation Booking</span>
+                            <span class="suggestion-tag" onclick="fillMessage('Do you accept insurance from [company name]?')">Insurance Inquiry</span>
+                            <span class="suggestion-tag" onclick="fillMessage('What are your working hours this week?')">Working Hours</span>
+                            <span class="suggestion-tag" onclick="fillMessage('Do you offer home sessions for stroke patients?')">Home Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Your Message</label>
+                        <div class="input-field textarea">
+                            <i class="fas fa-comment-dots"></i>
+                            <textarea id="userMessage" rows="4" placeholder="How can we help you?"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button onclick="sendTo('whatsapp')" class="btn-send wa">
+                            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                        </button>
+                        <button onclick="sendTo('email')" class="btn-send mail">
+                            <i class="fas fa-envelope"></i> Send via Email
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="footer reveal" id="contact">
+    <div class="footer-container">
+        <div class="footer-section about reveal-left">
+            <div class="footer-logo">
+                <img src="images/logo-removebg-preview.png" alt="Rehab Smart" class="logo-img"> Rehab Smart
+            </div>
+            <p>Royal Care is a leading physical therapy center dedicated to providing personalized rehabilitation services using advanced techniques and expert care.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/royalcare1/" target="_blank" class="icon-facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/pt.belalsamara" target="_blank" class="icon-instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.instagram.com/royal.care25?igsh=MWZodnRoczg3ejVjNA==" target="_blank" class="icon-instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/972599230793" target="_blank" class="icon-whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section links reveal">
+            <h3>Quick Links</h3>
+            <ul>
+            <li><a href="main.html#home">Home</a></li>
+            <li><a href="main.html#about-us">About Us</a></li>
+            <li><a href="main.html#departments">Departments</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="booking.html">Book Appointment</a></li>
+            <li><a href="Insurance.html">Insurance</a></li>
+            <li><a href="main.html#branches">Branches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section contact-info reveal-right">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-map-marker-alt"></i> فلسطين ، جنين ، دوار الداخلية عمارة العدل
+            <br >فلسطين ، جنين ، برج الجامعة ، مقابل مجمع الكراجات، الطابق ٢ </p>
+            <p><i class="fas fa-phone"></i> 00972599230793</p>
+            <p><i class="fas fa-phone"></i> 00970594090910 </p>
+            <p><i class="fas fa-envelope"></i> royal_care1@hotmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>All Rights Reserved &copy; 2026 Rehab Smart Center</p>
+    </div>
+</footer>
+
+<div id="google_translate_element" style="display:none"></div>
+
+<script>
+
+let currentLang = 'en';
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,ar',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+
+function waitForTranslate(callback) {
+    const check = setInterval(() => {
+        const select = document.querySelector('.goog-te-combo');
+        if (select) {
+            clearInterval(check);
+            callback(select);
+        }
+    }, 300);
+}
+
+function setLang(lang) {
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    document.querySelector(`.lang-btn.${lang}`).classList.add('active');
+
+    waitForTranslate((select) => {
+        select.value = lang;
+        select.dispatchEvent(new Event('change'));
+    });
+
+    console.log("Language switched to: " + lang);
+}
+
+function toggleMobileMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const toggleIcon = document.querySelector('.mobile-toggle i');
+    navMenu.classList.toggle('active');
+
+    if (navMenu.classList.contains('active')) {
+        toggleIcon.classList.replace('fa-bars', 'fa-times');
+    } else {
+        toggleIcon.classList.replace('fa-times', 'fa-bars');
+    }
+}
+
+window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    const hero = document.querySelector('.hero');
+    const heroHeight = hero ? hero.offsetHeight : 0;
+
+    if (window.scrollY > (heroHeight - 80)) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e){
+        e.preventDefault();
+        const targetAttr = this.getAttribute('href');
+        if (targetAttr === "#") return;
+        const target = document.querySelector(targetAttr);
+        if(target) {
+            target.scrollIntoView({behavior:'smooth'});
+            document.getElementById('navMenu').classList.remove('active');
+        }
+    });
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-stagger').forEach(el => {
+    revealObserver.observe(el);
+});
+
+function fillMessage(text) {
+    document.getElementById('userMessage').value = text;
+    const textarea = document.getElementById('userMessage');
+    textarea.focus();
+    textarea.style.borderColor = '#22c55e';
+    setTimeout(() => textarea.style.borderColor = '', 1000);
+}
+
+function sendTo(platform) {
+    const name = document.getElementById('userName').value;
+    const phone = document.getElementById('userPhone').value;
+    const msg = document.getElementById('userMessage').value;
+
+    if(!name || !msg) {
+        alert('Please fill in your name and message first');
+        return;
+    }
+
+    const fullText = `*New Contact Request*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Message:* ${msg}`;
+
+    if(platform === 'whatsapp') {
+        const waUrl = `https://wa.me/972594090910?text=${encodeURIComponent(fullText)}`;
+        window.open(waUrl, '_blank');
+    } else {
+        const mailBody = `Name: ${name}\nPhone: ${phone}\n\nMessage:\n${msg}`;
+        const mailUrl = `mailto:info@royalcare.com?subject=Website Contact - ${name}&body=${encodeURIComponent(mailBody)}`;
+        window.location.href = mailUrl;
+    }
+}
+</script>
+
+</body>
+</html>

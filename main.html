@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Care - Physical Therapy Center</title>
+<link rel="icon" type="image/x-icon" href="images/logo-removebg-preview.png">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="main.css">
+
+<!-- Google Translate -->
+<script type="text/javascript">
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,ar',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">
+            <img src="images/logo-removebg-preview.png" alt="Rehab Smart" class="logo-img">
+            <div class="logo-text">
+                <span class="brand-rehab">Rehab Smart</span>
+            </div>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="main.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="director.html"><i class="fas fa-user-md"></i>Director</a></li>
+            <li><a href="Insurance.html"><i class="fa-solid fa-shield-halved"></i>Insurance</a></li>
+            <li class="departments-link">
+                <a href="#departments"><i class="fas fa-layer-group"></i> Departments</a>
+                <div class="departments-dropdown">
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-child"></i></div><a href="pediatrics.html">Pediatric Rehabilitation Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-spider"></i></div><a href="Spider.html">Spider machine</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-user-friends"></i></div><a href="Adult.html">Adult Rehabilitation Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-dumbbell"></i></div><a href="Exercise.html">Therapeutic Exercise Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-brain"></i></div><a href="Behavioral.html">Behavioral Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-comment-dots"></i></div><a href="Speech.html">Speech Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-hand-holding-heart"></i></div><a href="Occupational.html">Occupational Therapy Unit</a></div>
+                    <div class="dept-item"><div class="dept-icon"><i class="fas fa-female"></i></div><a href="Women.html">Women's Section</a></div>
+                </div>
+            </li>
+            <li><a href="contact.html"><i class="fas fa-phone"></i> Contact </a></li>
+            <li><a href="login.php"><i class="fas fa-user"></i> Login </a></li>
+            <li><a href="booking.php" class="book-btn"><i class="fas fa-calendar-check"></i> Book Appointment</a></li>
+        </ul>
+        <div class="navbar-actions">
+    
+    <div class="lang-switcher">
+        <div class="lang-btn ar active" onclick="setLang('ar')">AR</div>
+        <div class="lang-btn en" onclick="setLang('en')">EN</div>
+    </div>
+
+
+    <button class="mobile-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+    </button>
+    </div>
+</nav>
+
+<header id="home" class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="images/main-ved.MOV" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <!-- Top badge -->
+        <div class="hero-badge reveal">
+            <i class="fas fa-star"></i>
+            <span>#1 in Palestine with CME Methodology</span>
+        </div>
+
+        <!-- Main title -->
+        <h1 class="hero-title reveal">
+            <span class="white-text">Not  just  a  center...</span>
+            <span class="highlight">A  Life  Project</span>
+        </h1>
+
+        <!-- Description -->
+        <p class="hero-subtitle reveal">
+            Since 2010 — Royal Care Center has been providing intensive rehabilitation and physiotherapy services, occupational therapy, speech therapy, behavioral therapy, and special education using the latest equipment and a specialized team.
+        </p>
+        
+        <!-- Buttons -->
+        <div class="hero-actions reveal">
+            <a href="https://wa.me/972599230793" target="_blank" class="hero-btn hero-btn-primary">
+                <i class="fab fa-whatsapp"></i>
+                <span>Book Your Appointment Now</span>
+            </a>
+            <a href="#departments" class="hero-btn hero-btn-secondary">
+                <span>Explore Our Departments</span>
+            </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats reveal">
+            <div class="stat-item">
+                <span class="stat-number">+15</span>
+                <span class="stat-label">Years of Community Service</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">8</span>
+                <span class="stat-label">Specialized Departments</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">2</span>
+                <span class="stat-label">Branches in Jenin</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<section id="about-us" class="about-section reveal">
+    <div class="about-container">
+        <div class="about-content reveal-left">
+            <h2 class="about-title">Royal Care Center</h2>
+            <p class="about-description">Royal Care Center was established in 2010 and aims to turn pain into hope by providing high-quality, professional, and compassionate care. We strive to help patients overcome health challenges and achieve independence and self-reliance. We are committed to accuracy, integrity, and respecting appointments, while fostering a supportive environment that enhances recovery and improves quality of life.</p>
+        </div>
+        
+        <div class="about-visual reveal-right">
+            <div class="image-wrapper">
+                <img src="images/photo-m.jpg" alt="Therapy Session" class="main-img">
+                <div class="experience-badge">
+                    <span class="number">+15</span>
+                    <span class="label">Years of experience</span>
+                </div>
+                <div class="floating-card patients">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <strong>+5000</strong>
+                        <span>Happy patient</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us-final reveal">
+    <div class="why-container">
+        <div class="why-text reveal-left">
+            <h1 class="main-title">Why Choose <br> Royal Care ?</h1>
+            <div class="accent-bar"></div>
+            <p class="description">
+                At Royal Care Center, we provide a holistic approach to health through professional expertise. 
+                We offer examination, treatment, and prevention all in one place.
+            </p>
+        </div>
+
+        <div class="why-grid reveal-stagger">
+            <div class="why-card">
+                <div class="img-container">
+                    <div class="img"><i class="fa-solid fa-calendar-minus"></i> </div>
+                    <div class="underline"></div>
+                </div>
+                <h3>Personalized Plans</h3>
+                <p>Treatment plans tailored specifically to your unique needs.</p>
+            </div>
+            <div class="why-card">
+                <div class="img-container">
+                    <div class="img"> <i class="fa-solid fa-award"></i> </div>
+                    <div class="underline"></div>
+                </div>
+                <h3>Expert Experience</h3>
+                <p>A team of highly qualified specialists with years of expertise.</p>
+            </div>
+            <div class="why-card">
+                <div class="img-container">
+                    <div class="img"> <i class="fa-solid fa-chart-gantt"></i> </div>
+                    <div class="underline"></div>
+                </div>
+                <h3>Wide Range of Cases</h3>
+                <p>Expertise in treating diverse orthopedic and neurological conditions.</p>
+            </div>
+            <div class="why-card">
+                <div class="img-container">
+                    <div class="img"> <i class="fa-solid fa-capsules"></i> </div>
+                    <div class="underline"></div>
+                </div>
+                <h3>Non-Surgical Care</h3>
+                <p>Focusing on effective, evidence-based non-surgical recovery.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="devices" class="specialties reveal">
+    <div class="section-header">
+        <h2>Therapeutic Devices Used</h2>
+        <div class="header-line"></div>
+        <p class="section-subtitle">Cutting-edge technology for advanced recovery</p>
+    </div>
+
+        <div class="devices-grid reveal-stagger">
+            <!-- SIS Card -->
+            <div class="device-card-v2" id="card-sis">
+                <div class="device-visual">
+                    <img src="images/sis.jpg" alt="Super Inductive System (SIS)">
+                    <div class="device-list-overlay">
+                        <h3>Treatments:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Nerve Damage & Carpal Tunnel</li>
+                            <li><i class="fas fa-check"></i> Herniated Disc & Spinal Fractures</li>
+                            <li><i class="fas fa-check"></i> Muscle Spasms & Weakness</li>
+                            <li><i class="fas fa-check"></i> Chronic Pain Management</li>
+                        </ul>
+                        <p class="physics-note">Electromagnetic waves up to 3.5 Tesla.</p>
+                    </div>
+                </div>
+                <div class="device-footer">
+                    <div class="device-info">
+                        <h3>Super Inductive System (SIS)</h3>
+                        <p>Deep Tissue Healing</p>
+                    </div>
+                    <button class="details-toggle-btn" onclick="toggleDeviceDetails('card-sis')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Shockwave Card -->
+            <div class="device-card-v2" id="card-shock">
+                <div class="device-visual">
+                    <img src="images/std.jpg" alt="Shockwave Therapy Device">
+                    <div class="device-list-overlay">
+                        <h3>Treatments:</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Joint & Chronic Pain</li>
+                            <li><i class="fas fa-check"></i> Sports Injuries & Ligament Tears</li>
+                            <li><i class="fas fa-check"></i> Tendonitis & Calcifications</li>
+                            <li><i class="fas fa-check"></i> Muscular Adhesions</li>
+                        </ul>
+                        <p class="physics-note">Non-invasive acoustic shockwaves.</p>
+                    </div>
+                </div>
+                <div class="device-footer">
+                    <div class="device-info">
+                        <h3>Shockwave Therapy Device</h3>
+                        <p>Tissue Regeneration</p>
+                    </div>
+                    <button class="details-toggle-btn" onclick="toggleDeviceDetails('card-shock')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- DEPARTMENTS -->
+<section id="departments" class="specialties reveal">
+    <div class="section-header">
+        <h2>Departments</h2>
+        <div class="header-line"></div>
+    </div>
+        
+    <div class="specialties-grid reveal-stagger">
+        <div class="specialties-wrapper">
+            <div class="specialty-card" style="background-image: url('images/child.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-child"></i></div>
+                    <h3 class="card-title">Pediatric Rehabilitation Unit</h3>
+                    <p class="card-desc">Providing specialized care to improve motor skills and support children with developmental delays.</p>
+                    <a href="pediatrics.html" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/spider.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-spider"></i></div>
+                    <h3 class="card-title">Spider machine</h3>
+                    <p class="card-desc">Advanced technology to enhance balance, body control, and movement for children and adults.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/old.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-user-friends"></i></div>
+                    <h3 class="card-title">Adult Rehabilitation Unit</h3>
+                    <p class="card-desc">Comprehensive rehabilitation programs for adults to restore mobility and independence.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/exercise.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3 class="card-title">Therapeutic Exercise Unit</h3>
+                    <p class="card-desc">Customized exercise programs to improve strength, flexibility, and overall physical health.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="specialties-wrapper">
+            <div class="specialty-card" style="background-image: url('images/behaviar.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="card-title">Behavioral Therapy Unit</h3>
+                    <p class="card-desc">Helping patients improve behavior, communication, and social interaction skills.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/hear.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-comment-dots"></i></div>
+                    <h3 class="card-title">Speech Therapy Unit</h3>
+                    <p class="card-desc">Supporting patients with speech, language, and communication disorders.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/occ.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <h3 class="card-title">Occupational Therapy Unit</h3>
+                    <p class="card-desc">Helping individuals regain independence in daily activities through specialized therapy.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="specialty-card" style="background-image: url('images/wemon.jpg');">
+                <div class="card-overlay"></div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fas fa-female"></i></div>
+                    <h3 class="card-title">Women's Section</h3>
+                    <p class="card-desc">A private and comfortable environment dedicated to women's health and rehabilitation.</p>
+                    <a href="#" class="card-link">Details.... <i class="fas fa-plus-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="values-section reveal">
+    <div class="section-header">
+        <h2>Our Core Values</h2>
+        <div class="header-line"></div>
+    </div>
+
+    <div class="values-grid reveal-stagger">
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>Comfort & Safety</h3>
+            <p>Providing a safe and comfortable treatment environment with full patient privacy.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Integrity</h3>
+            <p>Honesty and total transparency in all our medical and professional interactions.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-star"></i></div>
+            <h3>Excellence</h3>
+            <p>Strict commitment to excellence in providing integrated and effective healthcare.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-heart"></i></div>
+            <h3>Patient Focus</h3>
+            <p>Making the patient the center of our attention and personalized care plans.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-users"></i></div>
+            <h3>Teamwork</h3>
+            <p>Promoting a culture of teamwork and cooperation for better patient outcomes.</p>
+        </div>
+
+        <div class="value-card">
+            <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+            <h3>Innovation</h3>
+            <p>Supporting ongoing creativity and adopting the latest rehabilitation technologies.</p>
+        </div>
+    </div>
+</section>
+
+<!-- INSURANCE SECTION -->
+<section id="insurance" class="insurance-section reveal">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">We Accept Health Insurance Cards</h2>
+            <div class="header-line"></div>
+            <p class="section-subtitle">We work with major health insurance companies in Palestine to cover your therapy sessions.</p>
+        </div>
+
+        <div class="insurance-grid reveal-stagger">
+            <!-- Insurance Card 1 -->
+            <div class="insurance-card">
+                <div class="insurance-logo">
+                    <img src="images/insurance-img/natHealth.jpg" alt="NatHealth" >
+                </div>
+                <h3 class="insurance-name">NatHealth</h3>
+            </div>
+            <!-- Insurance Card 2 -->
+            <div class="insurance-card">
+                <div class="insurance-logo">
+                    <img src="images/insurance-img/smartHealth.jpg" alt="Smart Health">
+                </div>
+                <h3 class="insurance-name">Smart Health</h3>
+            </div>
+            <!-- Insurance Card 3 -->
+            <div class="insurance-card">
+                <div class="insurance-logo">
+                    <img src="images/insurance-img/globeMed.jpg" alt="GlobeMed">
+                </div>
+                <h3 class="insurance-name">GlobeMed</h3>
+            </div>
+            <!-- Insurance Card 4 -->
+            <div class="insurance-card">
+                <div class="insurance-logo">
+                    <img src="images/insurance-img/pal.jpg" alt="Palestine Insurance">
+                </div>
+                <h3 class="insurance-name">Palestine Insurance</h3>
+            </div>
+            <!-- Insurance Card 5 -->
+            <div class="insurance-card">
+                <div class="insurance-logo">
+                    <img src="images/insurance-img/tamkeen.jpg" alt="Tamkeen">
+                </div>
+                <h3 class="insurance-name">Tamkeen Insurance</h3>
+            </div>
+        </div>
+
+<div class="insurance-note reveal">
+    <div class="note-content">
+        <div class="note-icon-box">
+            <i class="fas fa-info-circle"></i>
+        </div>
+        <div class="note-body">
+            <h4>Coverage Information</h4>
+            <p>Don't see your insurance company? We are constantly expanding our partner list. You can verify your coverage or <a href="Insurance.html" class="inline-link">view all details here</a>.</p>
+        </div>
+    </div>
+    <div class="note-actions">
+        <a href="https://wa.me/972599230793" target="_blank" class="note-call-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span>Contact via WhatsApp</span>
+        </a>
+    </div>
+</div>
+    </div>
+</section>
+
+
+<section id="branches" class="branches-section reveal">
+        <div class="section-header reveal" >
+        <h2>Branches</h2>
+        <div class="header-line"></div>
+        <p class="section-subtitle"> We are always close to you to provide the best healthcare in our branches equipped with the latest technologies.</p>
+        </div>
+
+        <div class="branches-grid reveal-stagger">
+            <!-- Branch 1 -->
+            <div class="branch-card">
+                <div class="branch-info">
+                    <h3 class="branch-name"> First Branch — Duar Al-Dakhiliya  </h3>
+                    <div class="branch-specialty">
+                        <span class="label">Specialty:</span>
+                        <p>Pediatrics & Comprehensive Rehabilitation (Occupational Therapy, Speech Therapy, Behavior Modification, Special Education, CME).</p>
+                    </div>
+                    <div class="branch-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Duar Al-Dakhiliya, Al-Adl Building, 3rd floor — opposite the court, Haifa Street.</p>
+                    </div>
+                    <div class="branch-footer">
+                        <a href="https://wa.me/972599230793" target="_blank" class="branch-link"> Contact via WhatsApp <i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Branch 2 -->
+            <div class="branch-card">
+                <div class="branch-info">
+                    <h3 class="branch-name"> Second Branch — Burj Al-Jamaa(University Tower) </h3>
+                    <div class="branch-specialty">
+                        <span class="label">Specialty:</span>
+                        <p>Spine, Orthopedics, Sports Injuries, and Women's Section.</p>
+                    </div>
+                    <div class="branch-address">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p> Burj Al-Jamaa, opposite the garages complex, 2nd floor.</p>
+                    </div>
+                    <div class="branch-footer">
+                        <a href="https://wa.me/972599230793" target="_blank" class="branch-link">  Contact via WhatsApp  <i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="appointment" class="booking-cta-section reveal">
+    <div class="cta-shapes">
+        <div class="shape s1"></div>
+        <div class="shape s2"></div>
+    </div>
+    <div class="cta-container">
+        <div class="cta-content">
+            <h2 class="cta-heading">Are you ready to start and book your appointment?</h2>
+            <p class="cta-subheading">Thousands of patients who have regained their movement have joined thanks to our advanced rehabilitation programs. We're here to support you every step of the way...</p>
+            
+            <div class="cta-actions">
+                <a href="https://wa.me/+972599230793" class="main-booking-btn" target="_blank">
+                    <span>Book your appointment now easily</span>
+                </a>
+                <div class="cta-support">
+                    <div class="support-icon">
+                        <a href="https://wa.me/+972599230793" target="_blank" ><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <div class="support-text">
+                        <span>For quick contact and inquiries:</span>
+                        <strong>+972 59-923-0793</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <footer class="footer reveal" id="contact">
+    <div class="footer-container">
+        <div class="footer-section about reveal-left">
+            <div class="footer-logo">
+                <img src="images/logo-removebg-preview.png" alt="Rehab Smart" class="logo-img"> Rehab Smart
+            </div>
+            <p>Royal Care is a leading physical therapy center dedicated to providing personalized rehabilitation services using advanced techniques and expert care.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/royalcare1/" target="_blank" class="icon-facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/pt.belalsamara" target="_blank" class="icon-instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.instagram.com/royal.care25?igsh=MWZodnRoczg3ejVjNA==" target="_blank" class="icon-instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/972599230793" target="_blank" class="icon-whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section links reveal">
+            <h3>Quick Links</h3>
+            <ul>
+            <li><a href="main.html#home">Home</a></li>
+            <li><a href="main.html#about-us">About Us</a></li>
+            <li><a href="main.html#departments">Departments</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="booking.html">Book Appointment</a></li>
+            <li><a href="Insurance.html">Insurance</a></li>
+            <li><a href="main.html#branches">Branches</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section contact-info reveal-right">
+            <h3>Contact Info</h3>
+            <p><i class="fas fa-map-marker-alt"></i> فلسطين ، جنين ، دوار الداخلية عمارة العدل
+            <br >فلسطين ، جنين ، برج الجامعة ، مقابل مجمع الكراجات، الطابق ٢ </p>
+            <p><i class="fas fa-phone"></i> 00972599230793</p>
+            <p><i class="fas fa-phone"></i> 00970594090910 </p>
+            <p><i class="fas fa-envelope"></i> royal_care1@hotmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>All Rights Reserved &copy; 2026 Rehab Smart Center</p>
+    </div>
+</footer>
+
+<div id="google_translate_element" style="display:none"></div>
+
+<script>
+// LANGUAGE LOGIC
+let currentLang = 'en';
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,ar',
+        autoDisplay: false
+    }, 'google_translate_element');
+}
+
+function waitForTranslate(callback) {
+    const check = setInterval(() => {
+        const select = document.querySelector('.goog-te-combo');
+        if (select) {
+            clearInterval(check);
+            callback(select);
+        }
+    }, 300);
+}
+
+
+function setLang(lang) {
+   
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    document.querySelector(`.lang-btn.${lang}`).classList.add('active');
+
+        waitForTranslate((select) => {
+            select.value = lang;
+            select.dispatchEvent(new Event('change'));
+        });
+    console.log("Language switched to: " + lang);
+  
+}
+
+
+function toggleMobileMenu() {
+    const navMenu = document.getElementById('navMenu');
+    const toggleIcon = document.querySelector('.mobile-toggle i');
+    navMenu.classList.toggle('active');
+    
+    if (navMenu.classList.contains('active')) {
+        toggleIcon.classList.replace('fa-bars', 'fa-times');
+    } else {
+        toggleIcon.classList.replace('fa-times', 'fa-bars');
+    }
+}
+
+window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    const hero = document.querySelector('.hero');
+    const heroHeight = hero ? hero.offsetHeight : 0;
+    
+    if (window.scrollY > (heroHeight - 80)) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e){
+        e.preventDefault();
+        const targetAttr = this.getAttribute('href');
+        if (targetAttr === "#") return;
+        const target = document.querySelector(targetAttr);
+        if(target) {
+            target.scrollIntoView({behavior:'smooth'});
+            document.getElementById('navMenu').classList.remove('active');
+        }
+    });
+});
+
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, { 
+    threshold: 0.1, 
+    rootMargin: "0px 0px -50px 0px" 
+});
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-stagger').forEach(el => {
+    revealObserver.observe(el);
+});
+
+
+function toggleDeviceDetails(cardId) {
+    const card = document.getElementById(cardId);
+    if (!card) return;
+    
+    card.classList.toggle('active-details');
+    
+    const btn = card.querySelector('.details-toggle-btn');
+    if (card.classList.contains('active-details')) {
+        btn.innerHTML = '<i class="fas fa-times-circle"></i> Close';
+        btn.style.background = '#e6eb49'; 
+        btn.style.color = '#334155';
+    } else {
+        btn.innerHTML = '<i class="fas fa-info-circle"></i> Details';
+        btn.style.background = '#cfd2d5';
+        btn.style.color = '#334155';
+    }
+}
+
+</script>
+
+</body>
+</html>

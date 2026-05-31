@@ -1,0 +1,606 @@
+
+header {
+    position: relative;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.header-text {
+    max-width: 750px;
+    margin: auto;
+}
+
+.header-text h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.header-text p {
+    font-size: 20px;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+
+
+.section-header {
+    text-align: center;
+}
+
+.section-kicker {
+    color: #22c55e;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.section-header h2 {
+    position: relative;
+    display: inline-block;
+    font-size: 32px;
+    font-weight: 800;
+    color: #166534;
+    margin: 10px 0 20px;
+}
+
+.section-header h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: #22c55e;
+    border-radius: 10px;
+}
+
+
+
+.section-subtitle1 {
+    display: block;
+    text-align: center;
+    color: #a97504;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    color: #166534;
+    font-weight: 800;
+    line-height: normal;
+}
+
+.pediatrics-cases .section-title,
+.workflow-section .section-title {
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.section-subtitle,
+.section-subtext {
+    text-align: center;
+    color: #6b7280;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.about-pediatrics {
+    padding: 80px 8%;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.about-box {
+    max-width: 900px;
+    margin: auto;
+    background: rgb(222, 218, 218);
+    padding: 50px 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+}
+
+.about-box h2 {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #4a7453;
+    margin-bottom: 10px;
+}
+
+.about-box p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #79818d;
+}
+
+
+
+.pediatrics-cases {
+    padding: 120px 8%;
+}
+
+.cases-bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.case-card {
+    background: rgb(228, 220, 220);
+    border-radius: 18px;
+    padding: 18px 20px 18px 60px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    min-height: 90px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+    border: 1px solid #f1f5f9;
+    transition: 0.35s ease;
+}
+
+.case-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(34,197,94,0.05), rgba(59,130,246,0.04));
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+.case-card:hover::before {
+    opacity: 1;
+}
+
+.case-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 22px 45px rgba(0,0,0,0.08);
+}
+
+.case-card h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #9b6303;
+    margin: 0;
+}
+
+.check-inline {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(98, 142, 114, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #22c55e;
+    font-size: 0.75rem;
+}
+
+
+
+.workflow-section {
+    padding: 120px 8%;
+    background: #f8fafc;
+}
+
+.workflow-timeline {
+    max-width: 1000px;
+    margin: 60px auto 0;
+    position: relative;
+    padding: 40px 0;
+}
+
+.workflow-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 4px;
+    background: #e2e8f0;
+    transform: translateX(-50%);
+}
+
+.wf-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    position: relative;
+}
+
+.wf-item .wf-content {
+    background: white;
+    padding: 40px;
+    border-radius: 40px;
+    width: 42%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+}
+
+.wf-content h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #166534;
+    margin-bottom: 10px;
+}
+
+.wf-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #64748b;
+    margin: 0;
+}
+
+.wf-num {
+    width: 60px;
+    height: 60px;
+    background: #4a7453;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid #f8fafc;
+}
+
+.wf-num.secondary {
+    background: #996900;
+}
+
+.wf-icon {
+    width: 42%;
+    display: flex;
+    justify-content: center;
+    font-size: 4rem;
+    color: #e2e8f0;
+}
+
+.wf-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.working-hours-section {
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+    direction: ltr;
+    font-family: 'Cairo', sans-serif;
+}
+
+.working-hours-card {
+    background: #ffffff;
+    padding: 50px 70px;
+    border-radius: 40px;
+    border: 2px solid #f1f5f9;
+    box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    transition: transform 0.4s ease;
+}
+
+.working-hours-card:hover {
+    transform: translateY(-5px);
+}
+
+/* العنوان */
+.hours-content h2 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color:  #996900;
+    margin-bottom: 20px;
+}
+
+
+.hours-details {
+    color: #64748b;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+
+.main-hours,
+.closed-day {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+
+.main-hours i {
+    color: #10b981;
+    font-size: 1.3rem;
+}
+
+
+.closed-day i {
+    color: #ef4444;
+    font-size: 1.3rem;
+}
+
+/* نص الإغلاق */
+.closed-day {
+    color: #ef4444;
+    opacity: 0.9;
+}
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+@media (max-width: 768px) {
+    .working-hours-card {
+        padding: 30px;
+        border-radius: 30px;
+    }
+
+    .hours-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .hours-details {
+        font-size: 1.1rem;
+    }
+
+    .main-hours,
+    .closed-day {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+.pediatrics-cta {
+    padding: 100px 8%;
+}
+
+.cta-box {
+    background: linear-gradient(135deg, #016425, #26884b);
+    padding: 35px 40px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    gap: 25px;
+    transition: 0.3s ease;
+}
+
+.cta-box:hover {
+    transform: translateY(-5px);
+}
+
+.cta-info h3 {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.cta-info p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.cta-btns {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn-cta-wa {
+    background: white;
+    color: #166534;
+    padding: 18px 35px;
+    border-radius: 100px;
+    font-weight: 900;
+    text-decoration: none;
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-cta-wa p {
+    margin: 0;
+}
+
+.btn-cta-wa:hover {
+    transform: translateY(-3px);
+    background: #f0fdf4;
+}
+
+.btn-book-now {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 18px 35px;
+    border-radius: 100px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-book-now:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-3px);
+}
+/* =========================
+   OTHER SECTIONS (PILLS + ICONS)
+========================= */
+.other-sections {
+    background: #f8fafc;
+    text-align: center;
+    padding: 100px 5%;
+}
+
+.pills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 15px 28px;
+    background: #ffffff;
+    border: 2px solid rgba(30,58,138,0.1);
+    border-radius: 100px;
+
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+/* الأيقونة */
+.pill i {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    transition: 0.3s ease;
+}
+
+/* hover effect */
+.pill:hover {
+    background: var(--primary);
+    color: rgb(16, 91, 28);
+    transform: translateY(-5px);
+}
+
+/* تغيير لون النص والأيقونة عند hover */
+.pill:hover i {
+    color: rgb(16, 91, 28);
+}
+
+/* عنوان القسم */
+.other-sections .section-header h2 {
+    font-size: 2.3rem;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* الخط تحت العنوان */
+.other-sections .underline {
+    width: 80px;
+    height: 5px;
+    background: var(--secondary);
+    margin: 0 auto 40px auto;
+    border-radius: 10px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+    .pill {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 992px) {
+    .cases-bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cta-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-btns {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn-cta-wa,
+    .btn-book-now {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-text h1 {
+        font-size: 2rem;
+    }
+
+    .header-text p {
+        font-size: 16px;
+    }
+
+    .cases-bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-box {
+        padding: 35px 25px;
+    }
+
+    .cta-info h3 {
+        font-size: 22px;
+    }
+}
